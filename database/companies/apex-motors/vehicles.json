@@ -1,0 +1,108 @@
+[
+  {
+    "id": "v_apx_1",
+    "companyId": "apex-motors",
+    "brand": "Crest",
+    "model": "Breeze Hatch",
+    "variant": "ZXi Plus AMT",
+    "bodyType": "Hatchback",
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "exShowroom": 845000,
+    "rtoCharges": 76000,
+    "insurance": 34500,
+    "accessoriesPack": 14500,
+    "extendedWarranty": 12000,
+    "colors": [
+      "Liquid Silver",
+      "Arctic White",
+      "Graphite Grey"
+    ],
+    "inStockCount": 6,
+    "imageUrl": "/src/assets/images/car_city_hatchback_1796894219076.jpg",
+    "highlights": [
+      "6 Airbags Standard",
+      "9-inch Wireless CarPlay",
+      "22.4 km/l Mileage"
+    ]
+  },
+  {
+    "id": "v_apx_2",
+    "companyId": "apex-motors",
+    "brand": "Crest",
+    "model": "Terra Cross",
+    "variant": "SX(O) Turbo DCT",
+    "bodyType": "SUV",
+    "fuelType": "Petrol",
+    "transmission": "DCT",
+    "exShowroom": 1480000,
+    "rtoCharges": 148000,
+    "insurance": 56000,
+    "accessoriesPack": 22000,
+    "extendedWarranty": 19000,
+    "colors": [
+      "Fjord Slate Blue",
+      "Pearl White",
+      "Obsidian Black"
+    ],
+    "inStockCount": 4,
+    "imageUrl": "/src/assets/images/car_compact_suv_1796894218728.jpg",
+    "highlights": [
+      "Panoramic Sunroof",
+      "Level-2 ADAS Suite",
+      "Ventilated Front Seats"
+    ]
+  },
+  {
+    "id": "v_apx_3",
+    "companyId": "apex-motors",
+    "brand": "Crest",
+    "model": "Aetherion EV",
+    "variant": "Long Range 72 kWh",
+    "bodyType": "EV",
+    "fuelType": "Electric",
+    "transmission": "Single-Speed EV",
+    "exShowroom": 2150000,
+    "rtoCharges": 25000,
+    "insurance": 72000,
+    "accessoriesPack": 18000,
+    "extendedWarranty": 25000,
+    "colors": [
+      "Glacier Pearl",
+      "Titanium Silver"
+    ],
+    "inStockCount": 3,
+    "imageUrl": "/src/assets/images/car_electric_sedan_1796894218383.jpg",
+    "highlights": [
+      "560 km ARAI Range",
+      "7.2 kW Home Charger Included",
+      "0-100 in 6.4s"
+    ]
+  },
+  {
+    "id": "v_apx_4",
+    "companyId": "apex-motors",
+    "brand": "Crest",
+    "model": "Monarch 7",
+    "variant": "Signature AWD Diesel",
+    "bodyType": "SUV",
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "exShowroom": 2790000,
+    "rtoCharges": 295000,
+    "insurance": 94000,
+    "accessoriesPack": 32000,
+    "extendedWarranty": 28000,
+    "colors": [
+      "Gunmetal Graphite",
+      "Deep Obsidian"
+    ],
+    "inStockCount": 2,
+    "imageUrl": "/src/assets/images/car_luxury_suv_1796894218605.jpg",
+    "highlights": [
+      "7-Seater Captain Lounge",
+      "12-Speaker Surround Audio",
+      "All-Wheel Drive"
+    ]
+  }
+]

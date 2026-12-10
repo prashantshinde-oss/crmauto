@@ -1,0 +1,55 @@
+[
+  {
+    "id": "v_str_1",
+    "companyId": "sterling-suv",
+    "brand": "Overland",
+    "model": "Ridge X700",
+    "variant": "AX7 Luxury Diesel AT",
+    "bodyType": "SUV",
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "exShowroom": 2390000,
+    "rtoCharges": 310000,
+    "insurance": 82000,
+    "accessoriesPack": 28000,
+    "extendedWarranty": 24000,
+    "colors": [
+      "Graphite Metallic",
+      "Deep Forest",
+      "Pearl White"
+    ],
+    "inStockCount": 3,
+    "imageUrl": "/src/assets/images/car_luxury_suv_1796894218605.jpg",
+    "highlights": [
+      "Dual 10.25-inch Cockpit",
+      "4WD Terrain Modes",
+      "7-Seater Comfort"
+    ]
+  },
+  {
+    "id": "v_str_2",
+    "companyId": "sterling-suv",
+    "brand": "Overland",
+    "model": "TrailCompact 3XO",
+    "variant": "AX5 Turbo AT",
+    "bodyType": "SUV",
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "exShowroom": 1220000,
+    "rtoCharges": 146000,
+    "insurance": 44000,
+    "accessoriesPack": 16000,
+    "extendedWarranty": 15000,
+    "colors": [
+      "Nordic Slate",
+      "Silver Mist"
+    ],
+    "inStockCount": 5,
+    "imageUrl": "/src/assets/images/car_compact_suv_1796894218728.jpg",
+    "highlights": [
+      "5-Star Safety Rating",
+      "Skyroof Sunroof",
+      "360 Surround Camera"
+    ]
+  }
+]

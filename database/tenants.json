@@ -1,0 +1,47 @@
+[
+  {
+    "id": "apex-motors",
+    "name": "Apex Crest Motors Pvt. Ltd.",
+    "brand": "Crest Urban & EV",
+    "city": "Pune",
+    "address": "Plot 14, Baner Highway Showroom Hub, Pune 411045",
+    "phone": "+91 98201 44100",
+    "email": "sales@apexcrestmotors.in",
+    "gstin": "27AABCA8912K1Z4",
+    "dealerCode": "DLR-PNQ-104",
+    "accentColor": "#1D4ED8",
+    "currency": "INR",
+    "plan": "Enterprise",
+    "createdAt": "2026-08-12T09:48:55.475Z"
+  },
+  {
+    "id": "sterling-suv",
+    "name": "Sterling Overland Dealership",
+    "brand": "Overland 4x4 & Utility",
+    "city": "Bengaluru",
+    "address": "82 Outer Ring Road, Bellandur Auto Plaza, Bengaluru 560103",
+    "phone": "+91 99012 77820",
+    "email": "concierge@sterlingoverland.in",
+    "gstin": "29AABCS4410M1Z9",
+    "dealerCode": "DLR-BLR-208",
+    "accentColor": "#0F766E",
+    "currency": "INR",
+    "plan": "Enterprise",
+    "createdAt": "2026-09-06T09:48:55.479Z"
+  },
+  {
+    "id": "veloce-electra",
+    "name": "Veloce Electra Mobility",
+    "brand": "Veloce Pure Electric",
+    "city": "Mumbai",
+    "address": "Ground Wing, Worli Seaface Auto Gallery, Mumbai 400018",
+    "phone": "+91 98190 55310",
+    "email": "hello@veloceelectra.in",
+    "gstin": "27AABCV3109P1Z2",
+    "dealerCode": "DLR-BOM-312",
+    "accentColor": "#B45309",
+    "currency": "INR",
+    "plan": "Growth",
+    "createdAt": "2026-10-11T09:48:55.479Z"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "f_str_1",
+    "companyId": "sterling-suv",
+    "leadId": "l_str_1",
+    "userId": "u_str_s1",
+    "scheduledAt": "2026-12-10T12:48:55.480Z",
+    "channel": "Call",
+    "notes": "Follow up after afternoon Ridge X700 test drive.",
+    "status": "pending"
+  }
+]

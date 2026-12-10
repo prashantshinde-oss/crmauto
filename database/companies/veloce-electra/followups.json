@@ -1,0 +1,12 @@
+[
+  {
+    "id": "f_vel_1",
+    "companyId": "veloce-electra",
+    "leadId": "l_vel_1",
+    "userId": "u_vel_s1",
+    "scheduledAt": "2026-12-10T14:48:55.480Z",
+    "channel": "WhatsApp",
+    "notes": "Send charging station subsidy note with updated Volt GT quote.",
+    "status": "pending"
+  }
+]

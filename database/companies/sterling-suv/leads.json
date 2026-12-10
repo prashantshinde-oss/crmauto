@@ -1,0 +1,40 @@
+[
+  {
+    "id": "l_str_1",
+    "companyId": "sterling-suv",
+    "customerName": "Devika Menon",
+    "phone": "+91 98450 91234",
+    "city": "Bengaluru",
+    "budgetMin": 2500000,
+    "budgetMax": 3000000,
+    "preferredBodyType": "SUV",
+    "preferredFuel": "Diesel",
+    "interestedVehicleId": "v_str_1",
+    "stage": "Test Drive",
+    "source": "Showroom Walk-in",
+    "assignedToUserId": "u_str_s1",
+    "nextFollowUpAt": "2026-12-10T12:48:55.480Z",
+    "notes": "Family highway tourer requirement. Wants 7-seater Ridge X700 quote with accessories.",
+    "createdAt": "2026-12-08T09:48:55.480Z",
+    "updatedAt": "2026-12-09T09:48:55.480Z"
+  },
+  {
+    "id": "l_str_2",
+    "companyId": "sterling-suv",
+    "customerName": "Pranav Hegde",
+    "phone": "+91 98861 45210",
+    "city": "Bengaluru",
+    "budgetMin": 1300000,
+    "budgetMax": 1550000,
+    "preferredBodyType": "SUV",
+    "preferredFuel": "Petrol",
+    "interestedVehicleId": "v_str_2",
+    "stage": "New Enquiry",
+    "source": "WhatsApp Campaign",
+    "assignedToUserId": "u_str_s1",
+    "nextFollowUpAt": "2026-12-10T10:48:55.480Z",
+    "notes": "Asked for on-road Bengaluru quotation for TrailCompact 3XO.",
+    "createdAt": "2026-12-09T09:48:55.480Z",
+    "updatedAt": "2026-12-09T09:48:55.480Z"
+  }
+]

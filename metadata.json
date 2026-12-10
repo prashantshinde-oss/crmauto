@@ -1,0 +1,8 @@
+{
+  "name": "AutoPulse Showroom CRM",
+  "description": "Multi-tenant SaaS automobile showroom CRM with user-based lead tracking, follow-ups, budget-matched vehicle quotations, PDF export, WhatsApp sharing, and dealership admin command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

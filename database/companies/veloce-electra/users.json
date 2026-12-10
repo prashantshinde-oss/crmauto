@@ -1,0 +1,26 @@
+[
+  {
+    "id": "u_vel_admin",
+    "companyId": "veloce-electra",
+    "name": "Natasha Irani",
+    "email": "natasha@veloceelectra.in",
+    "phone": "+91 98190 55311",
+    "role": "admin",
+    "designation": "Showroom Head",
+    "monthlyTarget": 25,
+    "active": true,
+    "pin": "3333"
+  },
+  {
+    "id": "u_vel_s1",
+    "companyId": "veloce-electra",
+    "name": "Kabir Merchant",
+    "email": "kabir@veloceelectra.in",
+    "phone": "+91 98190 55319",
+    "role": "salesperson",
+    "designation": "EV Experience Specialist",
+    "monthlyTarget": 10,
+    "active": true,
+    "pin": "3001"
+  }
+]

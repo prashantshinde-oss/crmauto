@@ -1,0 +1,26 @@
+[
+  {
+    "id": "u_str_admin",
+    "companyId": "sterling-suv",
+    "name": "Rajeshwar Gowda",
+    "email": "rajesh@sterlingoverland.in",
+    "phone": "+91 99012 77821",
+    "role": "admin",
+    "designation": "Dealership Director",
+    "monthlyTarget": 35,
+    "active": true,
+    "pin": "2222"
+  },
+  {
+    "id": "u_str_s1",
+    "companyId": "sterling-suv",
+    "name": "Karthik Rao",
+    "email": "karthik@sterlingoverland.in",
+    "phone": "+91 99012 77830",
+    "role": "salesperson",
+    "designation": "4x4 Fleet Advisor",
+    "monthlyTarget": 10,
+    "active": true,
+    "pin": "2001"
+  }
+]

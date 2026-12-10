@@ -1,0 +1,44 @@
+[
+  {
+    "id": "f_apx_1",
+    "companyId": "apex-motors",
+    "leadId": "l_apx_1",
+    "userId": "u_apx_s1",
+    "scheduledAt": "2026-12-10T11:48:55.480Z",
+    "channel": "WhatsApp",
+    "notes": "Send updated on-road quotation PDF with 5-year HDFC EMI option.",
+    "status": "pending"
+  },
+  {
+    "id": "f_apx_2",
+    "companyId": "apex-motors",
+    "leadId": "l_apx_2",
+    "userId": "u_apx_s1",
+    "scheduledAt": "2026-12-10T06:48:55.480Z",
+    "channel": "Call",
+    "notes": "Confirm weekend home test drive slot for Breeze Hatch AMT.",
+    "status": "pending"
+  },
+  {
+    "id": "f_apx_3",
+    "companyId": "apex-motors",
+    "leadId": "l_apx_3",
+    "userId": "u_apx_s2",
+    "scheduledAt": "2026-12-10T13:48:55.480Z",
+    "channel": "Showroom Visit",
+    "notes": "Walk through home wall-box installation checklist and final discount.",
+    "status": "pending"
+  },
+  {
+    "id": "f_apx_4",
+    "companyId": "apex-motors",
+    "leadId": "l_apx_1",
+    "userId": "u_apx_s1",
+    "scheduledAt": "2026-12-08T09:48:55.480Z",
+    "completedAt": "2026-12-08T09:48:55.480Z",
+    "channel": "Test Drive",
+    "outcome": "Connected - Interested",
+    "notes": "Completed 12km highway test drive. Customer liked ride quality and cabin silence.",
+    "status": "completed"
+  }
+]

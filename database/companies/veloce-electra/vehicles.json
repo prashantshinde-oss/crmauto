@@ -1,0 +1,54 @@
+[
+  {
+    "id": "v_vel_1",
+    "companyId": "veloce-electra",
+    "brand": "Veloce",
+    "model": "Volt GT",
+    "variant": "Performance AWD 80 kWh",
+    "bodyType": "EV",
+    "fuelType": "Electric",
+    "transmission": "Single-Speed EV",
+    "exShowroom": 2490000,
+    "rtoCharges": 28000,
+    "insurance": 84000,
+    "accessoriesPack": 20000,
+    "extendedWarranty": 30000,
+    "colors": [
+      "Pearl Ice",
+      "Satin Silver"
+    ],
+    "inStockCount": 4,
+    "imageUrl": "/src/assets/images/car_electric_sedan_1796894218383.jpg",
+    "highlights": [
+      "610 km WLTP Range",
+      "800V Ultra-Fast Charging",
+      "Zero Tailpipe Emissions"
+    ]
+  },
+  {
+    "id": "v_vel_2",
+    "companyId": "veloce-electra",
+    "brand": "Veloce",
+    "model": "Spark City",
+    "variant": "Urban 42 kWh",
+    "bodyType": "Hatchback",
+    "fuelType": "Electric",
+    "transmission": "Single-Speed EV",
+    "exShowroom": 1140000,
+    "rtoCharges": 18000,
+    "insurance": 42000,
+    "accessoriesPack": 12000,
+    "extendedWarranty": 18000,
+    "colors": [
+      "Sterling Silver",
+      "Cloud White"
+    ],
+    "inStockCount": 7,
+    "imageUrl": "/src/assets/images/car_city_hatchback_1796894219076.jpg",
+    "highlights": [
+      "380 km City Range",
+      "8-Year Battery Warranty",
+      "Regenerative Paddle Modes"
+    ]
+  }
+]

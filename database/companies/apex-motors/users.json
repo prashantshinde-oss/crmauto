@@ -1,0 +1,38 @@
+[
+  {
+    "id": "u_apx_admin",
+    "companyId": "apex-motors",
+    "name": "Vikramaditya Joshi",
+    "email": "vikram@apexcrestmotors.in",
+    "phone": "+91 98201 44101",
+    "role": "admin",
+    "designation": "General Manager",
+    "monthlyTarget": 45,
+    "active": true,
+    "pin": "1111"
+  },
+  {
+    "id": "u_apx_s1",
+    "companyId": "apex-motors",
+    "name": "Rohan Deshmukh",
+    "email": "rohan@apexcrestmotors.in",
+    "phone": "+91 98201 44112",
+    "role": "salesperson",
+    "designation": "Senior Sales Executive",
+    "monthlyTarget": 14,
+    "active": true,
+    "pin": "1001"
+  },
+  {
+    "id": "u_apx_s2",
+    "companyId": "apex-motors",
+    "name": "Ananya Kulkarni",
+    "email": "ananya@apexcrestmotors.in",
+    "phone": "+91 98201 44118",
+    "role": "salesperson",
+    "designation": "SUV & EV Specialist",
+    "monthlyTarget": 12,
+    "active": true,
+    "pin": "1002"
+  }
+]
